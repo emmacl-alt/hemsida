@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smak &amp; Kök – Enkel matlagning</title>
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --text: #222222;
+      --muted: #5c5c5c;
+      --accent: #c85a32;
+      --accent-dark: #a64623;
+      --border: #e6dfd5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      max-width: 1000px;
+      margin: 2.5rem auto;
+      padding: 2.5rem 1.5rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 600px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 0.7rem 1.4rem;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+
+    .btn:hover {
+      background-color: var(--accent-dark);
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 0 auto 3rem;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      margin-top: 2.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .recipe-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent);
+      background-color: #fdf0eb;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      margin-bottom: 0.6rem;
+    }
+
+    .card h3 {
+      margin-bottom: 0.4rem;
+      font-size: 1.15rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1rem;
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 0.75rem;
+    }
+
+    .tips-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.5rem;
+    }
+
+    .tips-box ul {
+      padding-left: 1.25rem;
+    }
+
+    .tips-box li {
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      background-color: var(--surface);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="logo" href="#">Smak &amp; Kök</a>
+      <nav>
+        <a href="#recept">Recept</a>
+        <a href="#tips">Kökstips</a>
+        <a href="#om">Om sidan</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>God mat utan krångel</h1>
+    <p>Snabba vardagsrätter, tydliga ingredienser och enkla tips som gör matlagningen roligare.</p>
+    <a class="btn" href="#recept">Utforska recept</a>
+  </section>
+
+  <main>
+    <section id="recept">
+      <h2>Veckans recept</h2>
+      <div class="recipe-grid">
+        <article class="card">
+          <div>
+            <span class="tag">Vardag</span>
+            <h3>Krämig citronsallad med pasta</h3>
+            <p>Snabb pastarätt med citron, vitlök, olivolja, parmesan och färsk persilja.</p>
+          </div>
+          <div class="meta">20 min · 4 portioner</div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">Ugnsbakat</span>
+            <h3>Ugnsrostad lax med rotfrukter</h3>
+            <p>Allt på samma plåt med morötter, rödlök, dill och en snabb yoghurt- och örtås.</p>
+          </div>
+          <div class="meta">35 min · 4 portioner</div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">Grönt</span>
+            <h3>Kryddig linssoppa</h3>
+            <p>Värmande soppa på röda linser, krossade tomater, spiskummin och ingefära.</p>
+          </div>
+          <div class="meta">25 min · 4 portioner</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="tips">
+      <h2>Snabba kökstips</h2>
+      <div class="tips-box">
+        <ul>
+          <li><strong>Förbered innan du tänder spisen:</strong> Hacka lök, vitlök och grönsaker i förväg så går stekningen smidigt.</li>
+          <li><strong>Smaka av mot slutet:</strong> Syra (som citron eller vinäger) och en nypa salt lyfter ofta rätten precis före servering.</li>
+          <li><strong>Värm pannan ordentligt:</strong> En varm panna ger bättre stekyta och minskar risken att råvaror fastnar.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="om">
+      <h2>Om sidan</h2>
+      <p>Smak &amp; Kök är en enkel startsida för dig som vill bygga en egen receptsida eller matblogg med ren HTML och CSS.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Smak &amp; Kök. Byggd med HTML och CSS.</p>
+  </footer>
+</body>
+</html>
